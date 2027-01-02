@@ -1,3 +1,3 @@
-# ☁️ Chapter 09 — AWS Solutions Architect Associate
+# 🕸️ Chapter 09 — Distributed Systems
 
-🛠️ Placeholder for this chapter's small project, to be uploaded here.
+🛠️ Placeholder for this chapter's small project — it will be built and uploaded here.
