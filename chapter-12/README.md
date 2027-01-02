@@ -1,3 +1,3 @@
-# 🌤️ Chapter 12 — Google Associate Cloud Engineer
+# 🎓 Chapter 12 — Cloud Graduation Project
 
-🛠️ Placeholder for this chapter's small project, to be uploaded here.
+🛠️ Placeholder for this chapter's small project — it will be built and uploaded here.
